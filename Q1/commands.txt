@@ -1,0 +1,70 @@
+mkdir
+Creates required directories.
+
+Purpose:
+Used for creating the backup directory where unique files are stored.
+
+cp
+Copies files from one location to another.
+
+Purpose:
+Used to create backups of unique submissions.
+
+md5
+Generates a unique hash value for each file.
+
+Purpose:
+Used to compare file contents and identify duplicate submissions.
+
+grep
+Searches text patterns.
+
+Purpose:
+Used to check whether a file hash already exists.
+
+chmod +x
+Provides execute permission.
+
+Purpose:
+Allows the shell script to run as an executable program.
+
+ls
+Lists files and directories.
+
+Purpose:
+Used to verify created files and backup contents.
+
+cat
+Displays file contents.
+
+Purpose:
+Used to view reports and error logs.
+
+Redirection Operators Used
+>
+Example:
+
+> report.txt
+
+Purpose:
+
+Creates a file if it does not exist.
+Removes previous contents before writing new output.
+>>
+Example:
+
+>> report.txt
+
+Purpose:
+
+Appends information to an existing file.
+Preserves previous data.
+2>>
+Example:
+
+2>> errors.log
+
+PurposeErrors are redirected to a:
+
+Redirects error messages to a separate file.
+Keeps error information separate from normal output.

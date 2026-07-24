@@ -1,0 +1,142 @@
+COMMAND EXECUTION AND EXPLANATIONS
+
+Question 2: Web Server Child Process Monitoring
+
+==================================================
+1. Create the C source file
+==================================================
+
+Command:
+
+nano server_monitor.c
+
+Expected Output:
+
+(No output)
+
+Explanation:
+
+This command opens the Nano editor to create and edit the C program.
+
+--------------------------------------------------
+
+Paste the C program into the editor.
+
+Save the file using:
+
+CTRL + O
+Press ENTER
+CTRL + X
+
+Explanation:
+
+The program is saved as server_monitor.c and is ready for compilation.
+
+==================================================
+2. Compile the program
+==================================================
+
+Command:
+
+gcc server_monitor.c -o server_monitor
+
+Expected Output:
+
+(No output if compilation is successful)
+
+Explanation:
+
+The gcc compiler converts the C source file into an executable program named server_monitor.
+
+==================================================
+3. Execute the program
+==================================================
+
+Command:
+
+./server_monitor
+
+Expected Output:
+
+Parent Process Started. PID = xxxx
+
+Child Process Created. PID = xxxx
+
+Child Process Created. PID = xxxx
+
+Child Process Created. PID = xxxx
+
+Child xxxx completed successfully.
+
+Child xxxx completed successfully.
+
+Timeout detected. Terminating unresponsive child process...
+
+Child xxxx cleaned successfully.
+
+Child xxxx cleaned successfully.
+
+Child xxxx cleaned successfully.
+
+All child processes handled successfully.
+
+Explanation:
+
+The parent process creates three child processes. Two finish normally, while one becomes unresponsive. The parent detects the timeout, sends a termination signal, waits for all child processes, and prevents zombie processes.
+
+==================================================
+4. Verify running processes
+==================================================
+
+Command:
+
+ps -ef | grep server_monitor
+
+Expected Output:
+
+Shows the running process (if still active) or only the grep command after completion.
+
+Explanation:
+
+The ps command displays active processes, while grep filters the output to verify whether the monitoring program is still running.
+
+==================================================
+5. Verify parent-child relationship
+==================================================
+
+Command:
+
+pstree
+
+Expected Output:
+
+Displays the parent process and its child processes (if available on the system).
+
+Explanation:
+
+The pstree command displays the process hierarchy, making it easier to observe the relationship between the parent and child processes.
+
+==================================================
+6. Remove the executable (Optional)
+==================================================
+
+Command:
+
+rm server_monitor
+
+Expected Output:
+
+(No output)
+
+Explanation:
+
+The rm command deletes the compiled executable after testing, helping keep the working directory organized.
+
+==================================================
+Files Created During the Lab
+==================================================
+
+server_monitor.c
+server_monitor
+Question2_Code_Summary.md
+Question2_Command_Execution_Explanation.txt

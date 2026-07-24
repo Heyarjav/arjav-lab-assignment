@@ -1,0 +1,169 @@
+COMMAND EXECUTION AND EXPLANATIONS
+
+Question 1: Duplicate Submission Detection and Backup Script
+
+Operating System: macOS
+
+==================================================
+
+Create submissions directory
+==================================================
+Command:
+
+mkdir submissions
+cd submissions
+
+Output:
+
+(No output)
+
+Explanation:
+
+mkdir creates a directory named submissions for storing assignment files. cd moves into this directory so all operations happen inside it.
+
+==================================================
+2. Create sample submission files
+Command:
+
+echo "Operating Systems" > student1.txt
+cp student1.txt student2.txt
+echo "Linux Shell" > student3.txt
+echo "Database Systems" > student4.txt
+cp student3.txt student5.txt
+
+Output:
+
+(No output)
+
+Explanation:
+
+These commands create sample student submission files. The cp command creates duplicate files to test duplicate detection.
+
+==================================================
+3. Check created files
+Command:
+
+ls
+
+Output:
+
+student1.txt
+student2.txt
+student3.txt
+student4.txt
+student5.txt
+
+Explanation:
+
+The ls command displays files in the directory and confirms that submission files were created successfully.
+
+==================================================
+4. Create shell script
+Command:
+
+nano duplicate_backup.sh
+
+Output:
+
+(No output)
+
+Explanation:
+
+nano opens a terminal editor where the shell script is written and saved.
+
+==================================================
+5. Give execution permission
+Command:
+
+chmod +x duplicate_backup.sh
+
+Output:
+
+(No output)
+
+Explanation:
+
+chmod +x makes the script executable so it can be executed by the operating system.
+
+==================================================
+6. Execute script
+Command:
+
+./duplicate_backup.sh
+
+Output:
+
+Report Generated Successfully
+
+Explanation:
+
+The script scans submission files, identifies duplicates using file hashes, backs up unique files, and creates a report.
+
+==================================================
+7. View report
+Command:
+
+cat report.txt
+
+Output:
+
+Files Processed : 5
+Duplicate Files : 2
+Files Backed Up : 3
+
+Explanation:
+
+cat displays the generated report containing file processing information.
+
+==================================================
+8. Check backup directory
+Command:
+
+ls backup
+
+Output:
+
+student1.txt
+student3.txt
+student4.txt
+
+Explanation:
+
+The backup directory contains only unique submissions because duplicate files were skipped.
+
+==================================================
+9. Check error log
+Command:
+
+cat errors.log
+
+Output:
+
+(No output)
+
+Explanation:
+
+The error log stores execution errors separately. An empty file indicates successful execution.
+
+==================================================
+10. Verify final files
+Command:
+
+ls
+
+Output:
+
+backup
+duplicate_backup.sh
+errors.log
+report.txt
+student1.txt
+student2.txt
+student3.txt
+student4.txt
+student5.txt
+
+Explanation:
+
+This confirms that all required files created during the lab are present.
+
